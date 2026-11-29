@@ -1,4 +1,4 @@
-const CACHE = 'hw-garage-v6';
+const CACHE = 'hw-garage-v9';
 const FILES = ['./', './index.html', './styles.css', './app.js', './app.webmanifest', './assets/icon-192.png', './assets/icon-512.png', './assets/icon-180.png'];
 self.addEventListener('install', event => event.waitUntil(Promise.all([caches.open(CACHE).then(cache => cache.addAll(FILES)), self.skipWaiting()])));
 self.addEventListener('activate', event => event.waitUntil(Promise.all([caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key)))), self.clients.claim()])));
