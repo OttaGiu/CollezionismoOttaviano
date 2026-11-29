@@ -1,6 +1,6 @@
 # CollezionismoOttaviano · PWA
 
-Sito web responsive e installabile come web app su iPhone. Include schermata profili/avatar, garage in stile motorsport, foto, riconoscimento Gemini, ricerca web Google per stimare il prezzo di rivendita con link alle fonti, preferiti, aggiunte recenti ed esportazione CSV per Excel.
+Sito web responsive e installabile come web app su iPhone. Include schermata profili/avatar, garage in stile motorsport, foto davanti e dietro, riconoscimento Gemini, controllo doppioni, scheda completa con tutti i dettagli, ricerca gratuita dei prezzi, preferiti ed esportazione CSV per Excel.
 
 ## Installare su iPhone senza pubblicazione pubblica
 
@@ -18,6 +18,7 @@ Un HTML aperto direttamente da File/Download non può installare il service work
 - La funzione prezzo apre ricerche gratuite su Google eBay con filtro per vendite concluse. Il sito non usa API di ricerca a pagamento e non calcola da solo il prezzo: confronta gli annunci e inserisci il valore manualmente. Le vendite realizzate sono un riferimento migliore dei prezzi richiesti, ma le varianti e le condizioni cambiano il valore.
 
 Per aprire in locale sul computer basta aprire `index.html`; l'installazione su iPhone, fotocamera e modalità offline richiedono il sito su HTTPS.
+
 
 
 
