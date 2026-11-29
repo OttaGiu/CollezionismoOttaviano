@@ -1,6 +1,6 @@
 # CollezionismoOttaviano · PWA
 
-Sito web responsive e installabile come web app su iPhone. Include profili/avatar, garage motorsport, foto davanti e dietro, riconoscimento modello con Gemini, controllo doppioni, dettagli della scheda, ingrandimento foto, gradazione visiva dello stato con Gemini, valore iniziale di 3 € se manca, ricerca gratuita dei prezzi, preferiti ed esportazione CSV compatibile con Excel.
+Sito web responsive e installabile come web app su iPhone. Include profili/avatar, garage motorsport, sezioni per marca, scansione rapida con foto davanti/dietro che apre la scheda già presente o salva automaticamente i modelli nuovi a 3 €, riconoscimento modello e marca con Gemini, controllo doppioni, dettagli della scheda, ingrandimento foto, gradazione visiva dello stato con Gemini, valore iniziale di 3 € se manca, ricerca gratuita dei prezzi, preferiti ed esportazione CSV compatibile con Excel.
 
 ## Installazione
 
