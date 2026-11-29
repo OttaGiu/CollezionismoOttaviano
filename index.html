@@ -9,6 +9,7 @@
 <nav class="bottom-nav" id="bottomNav"><button data-tab="garage" onclick="go('garage')"><i>▦</i>Garage</button><button data-tab="recent" onclick="go('recent')"><i>◷</i>Recenti</button><button data-tab="favorites" onclick="go('favorites')"><i>♥</i>Preferite</button><button class="add-tab" data-tab="add" onclick="go('add')"><i>＋</i>Aggiungi</button><button data-tab="settings" onclick="go('settings')"><i>⚙</i>Altro</button></nav></div>
 <input id="photoInput" type="file" accept="image/*" capture="environment" hidden>
 <input id="photoBackInput" type="file" accept="image/*" capture="environment" hidden>
+<div id="imageViewer" class="image-viewer" hidden onclick="if(event.target===this)closeImage()"><button class="image-viewer-close" onclick="closeImage()" aria-label="Chiudi immagine">×</button><img id="largeCarImage" alt="Foto ingrandita"><div id="imageViewerCaption"></div></div>
 <div class="toast" id="toast"></div><div class="modal-backdrop" id="modal" onclick="if(event.target===this)closeModal()"><section class="modal" id="modalContent"></section></div>
 <script src="app.js"></script><script>if('serviceWorker' in navigator && location.protocol==='https:'){navigator.serviceWorker.register('./service-worker.js').catch(()=>{});}</script></body></html>
 
