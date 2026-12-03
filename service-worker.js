@@ -1,5 +1,5 @@
-const CACHE = 'hw-garage-v17';
-const APP_SHELL = ['./', './index.html', './styles.css?v=17', './app.js?v=17', './app.webmanifest', './assets/icon-192.png', './assets/icon-512.png', './assets/icon-180.png'];
+const CACHE = 'hw-garage-v20';
+const APP_SHELL = ['./', './index.html', './styles.css?v=20', './app.js?v=20', './app.webmanifest', './assets/icon-192.png', './assets/icon-512.png', './assets/icon-180.png'];
 const NETWORK_FIRST = /\.(?:html|css|js|webmanifest)$/i;
 self.addEventListener('install', event => event.waitUntil(Promise.all([caches.open(CACHE).then(cache => cache.addAll(APP_SHELL)), self.skipWaiting()])));
 self.addEventListener('activate', event => event.waitUntil(Promise.all([caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key)))), self.clients.claim()])));
